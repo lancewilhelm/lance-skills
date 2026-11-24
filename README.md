@@ -1,38 +1,44 @@
 # lance-skills
 
-Agent Skills I use with [Hermes Agent](https://github.com/NousResearch/hermes-agent).
-Each folder is one skill in the open [Agent Skills](https://agentskills.io/specification)
-layout: a `SKILL.md` with YAML frontmatter, plus optional `references/`, `templates/`,
-`scripts/`, `assets/` and `examples/` folders.
+Agent Skills I use across [Hermes Agent](https://github.com/NousResearch/hermes-agent),
+Claude Code, Codex, and Antigravity. Each folder is one skill in the open
+[Agent Skills](https://agentskills.io/specification) layout: a `SKILL.md` with YAML
+frontmatter, plus optional `references/`, `templates/`, `scripts/`, `assets/` and
+`examples/` folders.
 
 | Skill | What it does |
 |---|---|
 | [`morning-intel`](skills/morning-intel/SKILL.md) | Researches the morning's news on your topics, checks it against primary sources, and lays it out as a 2-3 page two-column PDF newspaper, "The Morning Intel". Includes the template, render and QA scripts, an NWS weather helper, and a sourcing playbook. |
+| [`plain-english`](skills/plain-english/SKILL.md) | Prompt-only editing and drafting skill that rewrites dense AI prose into clear, first-pass English using six psycholinguistic readability rules from Clark, Martin, & Mahowald (2026). No scripts or external dependencies; works across agent harnesses or as a standalone prompt. |
 
 ![Sample page](skills/morning-intel/examples/sample-issue-page-1.png)
 
 ## Install in Hermes
 
-Pick one. All commands are from the Hermes docs (links below).
+Pick one. Replace `<skill>` with `morning-intel` or `plain-english`. All commands are from the Hermes docs (links below).
 
 ```bash
 # 1. From GitHub, by path (works with this repo layout)
-hermes skills install lancewilhelm/lance-skills/skills/morning-intel
+hermes skills install lancewilhelm/lance-skills/skills/<skill>
 
 # 2. From a raw SKILL.md URL (copies SKILL.md plus every file it names under
 #    references/, templates/, scripts/, assets/, examples/)
-hermes skills install https://raw.githubusercontent.com/lancewilhelm/lance-skills/main/skills/morning-intel/SKILL.md
+hermes skills install https://raw.githubusercontent.com/lancewilhelm/lance-skills/main/skills/<skill>/SKILL.md
 
 # 3. Local copy
 mkdir -p ~/.hermes/skills/productivity
-cp -r skills/morning-intel ~/.hermes/skills/productivity/
+cp -r skills/<skill> ~/.hermes/skills/productivity/
 ```
 
 Or point Hermes at a checkout of this repo with `skills.external_dirs` in `~/.hermes/config.yaml`.
 
 A tap (`hermes skills tap add lancewilhelm/lance-skills`) looks under `skills/` by default, which is where this repo keeps its skills.
 
-New sessions see the skill as `/morning-intel`. In a running session use `/reset`.
+New sessions see the skills as `/morning-intel` and `/plain-english`. In a running session use `/reset`.
+
+## Set up plain-english
+
+No dependencies or scripts are required. Copy `skills/plain-english/` into your harness skills directory (`~/.hermes/skills/`, `~/.claude/skills/`, `~/.codex/skills/`, or `~/.gemini/config/skills/`), or paste the body of [`SKILL.md`](skills/plain-english/SKILL.md) directly into a standalone system prompt or custom assistant.
 
 ## Set up morning-intel
 
@@ -55,6 +61,7 @@ New sessions see the skill as `/morning-intel`. In a running session use `/reset
 - Cron jobs and delivery targets: https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/cron.md
 - Email gateway: https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/messaging/email.md
 - NWS API: https://www.weather.gov/documentation/services-web-api
+- Psycholinguistic basis for `plain-english`: Clark, Martin, & Mahowald (2026), *Why is AI-generated language so hard to understand?* — https://arxiv.org/abs/2610.29162
 
 Checked against Hermes Agent `main` at commit 6bb377a51 on 2026-10-30.
 
