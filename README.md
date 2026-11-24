@@ -8,10 +8,8 @@ frontmatter, plus optional `references/`, `templates/`, `scripts/`, `assets/` an
 
 | Skill | What it does |
 |---|---|
-| [`morning-intel`](skills/morning-intel/SKILL.md) | Researches the morning's news on your topics, checks it against primary sources, and lays it out as a 2-3 page two-column PDF newspaper, "The Morning Intel". Includes the template, render and QA scripts, an NWS weather helper, and a sourcing playbook. |
+| [`morning-intel`](skills/morning-intel/README.md) | Researches the morning's news on your topics, checks it against primary sources, and lays it out as a 2–3 page, two-column PDF newspaper, "The Morning Intel". Includes a template, rendering and QA scripts, an NWS weather helper, and a sourcing playbook. See its [README](skills/morning-intel/README.md) for sample pages and setup steps. |
 | [`plain-english`](skills/plain-english/SKILL.md) | Prompt-only editing and drafting skill that rewrites dense AI prose into clear, first-pass English using six psycholinguistic readability rules from Clark, Martin, & Mahowald (2026). No scripts or external dependencies; works across agent harnesses or as a standalone prompt. |
-
-![Sample page](skills/morning-intel/examples/sample-issue-page-1.png)
 
 ## Install in Hermes
 
@@ -42,14 +40,7 @@ No dependencies or scripts are required. Copy `skills/plain-english/` into your 
 
 ## Set up morning-intel
 
-1. Install the render tools: Chrome or Chromium, poppler-utils (`pdftoppm`, `pdfinfo`, `pdftotext`),
-   Python 3.9+. Then run `skills/morning-intel/scripts/install_fonts.sh` (Inter, IBM Plex Serif, IBM Plex Mono).
-2. Copy `skills/morning-intel/references/config.example.yaml` to `~/morning-intel/morning-intel.yaml` and fill it in.
-3. Check the render: `python3 skills/morning-intel/scripts/render.py skills/morning-intel/examples/sample-issue.html --pdf ~/morning-intel/test.pdf`
-   then `python3 skills/morning-intel/scripts/qa.py ~/morning-intel/test.pdf --html skills/morning-intel/examples/sample-issue.html` should print `PASS`.
-4. Schedule it: see "Hermes: scheduling and delivery" in [`SKILL.md`](skills/morning-intel/SKILL.md). Short version:
-   run the gateway as a service (`hermes gateway install`), set up the email gateway (`hermes gateway setup`),
-   then create a weekday job with `--deliver email` and a weekend job with `--deliver origin`.
+Requires Chrome or Chromium, `poppler-utils` (`pdftoppm`, `pdfinfo`, `pdftotext`), Python 3.9+, and the bundled font installer. See the [`morning-intel` README](skills/morning-intel/README.md) for sample pages, step-by-step setup, and verification commands, or read [`SKILL.md`](skills/morning-intel/SKILL.md) for the full agent instructions and scheduling details.
 
 ## Sources
 
