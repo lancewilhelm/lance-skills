@@ -1,0 +1,5 @@
+interface:
+  display_name: "Set up Lance mode"
+  short_description: "Record how a repo delivers, checks, runs, and releases"
+policy:
+  allow_implicit_invocation: false

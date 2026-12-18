@@ -1,0 +1,5 @@
+interface:
+  display_name: "Lance mode"
+  short_description: "Size the task, route it, and work in Lance's style"
+policy:
+  allow_implicit_invocation: false
