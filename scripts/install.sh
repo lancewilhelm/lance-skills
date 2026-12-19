@@ -7,7 +7,7 @@
 #   scripts/install.sh --uninstall  remove only the links that point into this repo
 set -euo pipefail
 
-SKILLS=(lance-mode setup-lance-mode ship release try-it design-candidates panel where-are-we)
+SKILLS=(lance-mode setup-lance-mode ship release try-it design-candidates panel where-are-we cleanup)
 TARGETS=("$HOME/.claude/skills" "$HOME/.codex/skills" "$HOME/.gemini/config/skills")
 
 repo="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"

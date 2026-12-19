@@ -25,6 +25,7 @@ frontmatter, plus optional `references/`, `templates/`, `scripts/`, `assets/` an
 | [`design-candidates`](skills/design-candidates/SKILL.md) | Compare several working mockups, then refine the chosen one. |
 | [`panel`](skills/panel/SKILL.md) | Ask models from several vendors independently, then give one verdict. |
 | [`where-are-we`](skills/where-are-we/SKILL.md) | Compare the plan with what exists, and recommend the next step. |
+| [`cleanup`](skills/cleanup/SKILL.md) | Find the branches and worktrees whose work already landed, and remove them locally and on GitHub. |
 
 To link the stack into Claude Code, Codex, and Antigravity:
 
@@ -34,7 +35,7 @@ scripts/install.sh             # link, or change nothing if a skill with that na
 scripts/install.sh --replace   # back up whatever is in the way, then link
 ```
 
-After an edit, run `python3 scripts/check.py`. It confirms that every path and principle that the skills name exists.
+After an edit, run `python3 scripts/check.py`. It confirms that every path and principle that the skills name exists. After an edit to `cleanup`, also run `python3 scripts/test_cleanup.py`, which tries it on a throwaway repo.
 
 The principles and playbooks are adapted from [pstack](skills/lance-mode/CREDITS.md) by Lauren Tan (MIT).
 

@@ -43,6 +43,7 @@ When instructions disagree, use this order: the user's words in this conversatio
 |---|---|
 | To commit, push, open a PR, merge, or clean up after a merge | `../ship/SKILL.md` |
 | A version tagged or published | `../release/SKILL.md` |
+| Old branches and worktrees cleared out | `../cleanup/SKILL.md` |
 | To try the change by hand | `../try-it/SKILL.md` |
 | Mockups, options, or a new look | `../design-candidates/SKILL.md` |
 | Other models' opinions or a review from another vendor | `../panel/SKILL.md` |

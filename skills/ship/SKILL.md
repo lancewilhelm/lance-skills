@@ -72,7 +72,7 @@ After the merge, read the PR back and confirm that its state is `MERGED`. A comm
 1. Stop the servers and processes that you started for this work. Leave the others running.
 2. Switch to the default branch and pull it.
 3. Remove the worktree, the local branch, and the remote branch, but only after you confirm that the work is on the default branch. After a squash merge, `git branch -d` refuses. Confirm that the PR is merged and that the local tip matches the PR's head commit, then use `-D`.
-4. Never delete a branch with commits that did not land, or a worktree with uncommitted changes. List them in the report.
+4. Never delete a branch with commits that did not land, or a worktree with uncommitted changes. List them in the report. This step covers only the work that you shipped. The `cleanup` skill handles older leftovers.
 5. Watch the workflow that runs after the merge until it finishes. If it fails, read the log and report the cause.
 
 ## Never
