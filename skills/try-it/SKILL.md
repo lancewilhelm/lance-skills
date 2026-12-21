@@ -17,7 +17,7 @@ Use the **Run** and **Verify** lines of the project profile (`lance-profile.md` 
 
 ## 2. Check it yourself
 
-Start it, open it through the same entry point that the user will use, and perform the changed action. Use the repo's verify skill when there is one. Look at the result on the screen, not only at the log. If the user will test on a phone, check the small size too, and make sure that the address is reachable from that device.
+Start it, open it through the same entry point that the user will use, and perform the changed action. Drive a web page with a headless browser or the harness's own preview, not the user's browser. Use the repo's verify skill when there is one. Look at the result on the screen, not only at the log. If the user will test on a phone, check the small size too, and make sure that the address is reachable from that device.
 
 Fix what you find before you hand it over. If it will not start, fix the setup. If you cannot, name the blocker and give the shortest way around it.
 

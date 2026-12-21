@@ -18,7 +18,7 @@ frontmatter, plus optional `references/`, `templates/`, `scripts/`, `assets/` an
 | Skill | What it does |
 |---|---|
 | [`lance-mode`](skills/lance-mode/SKILL.md) | The router: task levels, principles, playbooks, and reply style. |
-| [`setup-lance-mode`](skills/setup-lance-mode/SKILL.md) | Records how a repo delivers, checks, runs, verifies, and releases, in a private file inside `.git`. Run it once per project. |
+| [`setup-lance-mode`](skills/setup-lance-mode/SKILL.md) | Records how a repo delivers, checks, runs, verifies, and releases, and which models to use for roles such as mockups, in a private file inside `.git`. Run it once per project. |
 | [`ship`](skills/ship/SKILL.md) | Commit, push or open a PR, get CI passing, merge, clean up, and watch the build. |
 | [`release`](skills/release/SKILL.md) | Choose a version, write the notes, publish, and confirm the artifacts. |
 | [`try-it`](skills/try-it/SKILL.md) | Verify a change, then leave it running for a person to try. |

@@ -1,6 +1,6 @@
 ---
 name: design-candidates
-description: "Explore a visual or interaction decision with several working candidates, shown side by side, then refine from feedback. Use when the user asks for mockups, options, variations, candidates, or a redesign, or when a UI decision is open."
+description: "Explore a visual or interaction decision with several working candidates, shown side by side, then refine from feedback. Use when the user asks for mockups, a prototype, options, variations, candidates, or a redesign, when they hint at a new look (it feels dated, make it nicer, a new screen with no design yet), or when a UI decision is open."
 ---
 
 # Design candidates
@@ -22,17 +22,23 @@ Build three candidates unless the user gives a number. Each one takes a differen
 - Make the interaction work when the decision is about behavior or motion.
 - Put them on one page with fixed labels: A, B, C. Never reuse a label for a different design.
 
-If the user asks for another model as the designer, or for several, send each one the same brief through `../lance-mode/models.md`. Do not show one designer another's work.
+### Who builds them
+
+The **Designer** role builds the candidates. Find its model with `../lance-mode/models.md`, which also covers the override in the project profile. If this session already runs on that model, build them yourself. Otherwise delegate the build, and say in one line which model is designing.
+
+Give the designer the decision from step 1, the paths of the real screens and styles, what the user has accepted or rejected, the rules in this step, and the scratch folder to write to. You still do steps 3 to 5 yourself.
+
+If the user asks for several designers, send each one the same brief. Do not show one designer another's work.
 
 ## 3. Look, then show
 
-Open the page yourself, take a screenshot of each candidate, and fix what looks broken.
+Load the page in a headless browser, or in the harness's own preview, take a screenshot of each candidate, and fix what looks broken. Do not open it in the user's browser unless they ask, because a new tab takes over the window that they are using.
 
 Show the candidates in the conversation with the harness's inline preview, or as images if it has none. For each one, give a line on the idea and a line on what it costs. Then recommend one, and say why.
 
 ## 4. Refine
 
-- Turn the feedback into a short list of what to keep, change, and drop. Apply all of it.
+- Turn the feedback into a short list of what to keep, change, and drop. Apply all of it. If a designer built the candidates, send the list to the same designer.
 - "More like C" means new variations of C: C1, C2, C3. Keep C visible for comparison.
 - **If two rounds miss, stop adjusting.** Write down what the feedback has in common and the assumption that your designs shared. Then offer a new direction, or ask one specific question.
 - Prefer removing something to adding something. Most feedback of the form "too busy" or "too heavy" asks for fewer elements.
